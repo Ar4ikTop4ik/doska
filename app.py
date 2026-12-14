@@ -1,7 +1,6 @@
 from flask import Flask, render_template, request, redirect, url_for
 from classes.object import Object
-
-forOBJ = []
+from config import forOBJ
 
 app = Flask(__name__)
 
@@ -9,7 +8,7 @@ app = Flask(__name__)
 def index():
     return render_template('index.html', obj=forOBJ)
 
-@app.route('/obj/<int:obj_id>')
+@app.route('/obj/<int:object_id>')
 def obj_detail(object_id):
     return render_template('obj_detail.html', obj=(Object, object_id))
 
@@ -27,7 +26,6 @@ def create():
             return render_template('create.html', error=e)
     
         forOBJ.append(obj)
-        print(forOBJ)
     
         return redirect(url_for('index'))
 
