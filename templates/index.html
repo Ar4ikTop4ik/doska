@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}О {% endblock %}
+
+{% block content %}
+
+<table border="1">
+    <tr>
+       <th>Название</th>
+       <th>Описание</th>
+       <th>Цена</th>
+    </tr>
+    <tr>
+       <a href="">{{ obj.name }}</a>
+       <a href="">{{ obj.opisanie }}</a>
+       <a href="">{{ obj.price }}</a>
+    </tr>
+</table>
+
+{% endblock %}

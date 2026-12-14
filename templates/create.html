@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Создание объявления{% endblock %}
+
+{% block content %}
+
+<h1>Новое объявление</h1>
+<hr>
+<form method="POST">
+<input type="text" placeholder="Объявление1" required>
+<input type="text" placeholder="Описание услуги1" required>
+<input type="number" placeholder="Цена" required>
+
+<button type="submit">Добавить</button>
+</form>
+
+{% endblock %}

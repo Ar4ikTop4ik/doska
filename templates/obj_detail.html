@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}О {{ obj.name }}{% endblock %}
+
+{% block content %}
+
+<h1>Объявление - {{ obj.name }}</h1>
+<p>Описание - {{ obj.opisanie }}</p>
+<p>Цена - {{ obj.price }}</p>
+
+{% endblock %}
